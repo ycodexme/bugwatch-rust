@@ -2,7 +2,7 @@ use bugwatch::{init, capture_message, capture_exception, set_tag, set_user, add_
 
 #[test]
 fn dsn_parsing_https_ok() {
-    let parsed = bugwatch::parse_dsn("https://bw-abc123@bugwatch-api.loadmindx.com/api/1").unwrap();
+    let parsed = bugwatch::parse_dsn("https://bw-abc123@bugwatch-api.querymindx.tech/api/1").unwrap();
     assert_eq!(parsed.public_key, "bw-abc123");
     assert!(parsed.store_url.ends_with("/store/"));
 }

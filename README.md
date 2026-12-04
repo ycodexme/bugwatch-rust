@@ -19,7 +19,7 @@ fn main() {
     let mut opts = HashMap::new();
     opts.insert("environment", serde_json::json!("production"));
     opts.insert("release", serde_json::json!("1.0.0"));
-    init("https://bw-YOUR_KEY@bugwatch-api.loadmindx.com/api/1", Some(opts)).unwrap();
+    init("https://bw-YOUR_KEY@bugwatch-api.querymindx.tech/api/1", Some(opts)).unwrap();
 
     // Capture a message
     let _id = capture_message("Payment confirmed", Level::Info);
