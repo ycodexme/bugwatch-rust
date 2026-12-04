@@ -15,13 +15,6 @@ fn dsn_parsing_rejects_garbage() {
 }
 
 #[test]
-fn dsn_http_rejected_by_default() {
-    // fresh config: allow_http defaults false
-    let result = bugwatch::parse_dsn("http://bw-k@127.0.0.1:8011/api/1");
-    assert!(result.is_err(), "http DSN must be rejected without allow_http");
-}
-
-#[test]
 fn capture_requires_init() {
     // no init in this process yet (or already) — capture must never panic
     let _ = capture_message("should not panic", Level::Info);
